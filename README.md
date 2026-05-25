@@ -15,7 +15,7 @@
 
 ---
 
-## 🧭 Overview
+##  Overview
 
 **LogiSense** is a full-stack logistics analytics system built for Logistics companies. It combines a normalized **PostgreSQL relational database** with a **browser-based interactive dashboard** that requires zero backend — just upload your data and explore.
 
