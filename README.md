@@ -15,7 +15,7 @@
 
 ## What is LogiSense?
 
-Logistics companies generate enormous amounts of data every day — shipments, payments, delivery statuses, employee records — but most of it sits unused in spreadsheets and databases. **LogiSense bridges that gap.**
+Logistics companies generate enormous amounts of data every day including shipments, payments, delivery statuses, employee records but most of it sits unused in spreadsheets and databases. **LogiSense bridges that gap.**
 
 It's a full-stack logistics analytics platform that takes your raw operational data and transforms it into clear, visual business intelligence. Built on a normalized **PostgreSQL relational database** and paired with a **zero-backend browser dashboard**, LogiSense answers the questions that actually matter to logistics businesses: *Which branches are failing deliveries? Who are our at-risk customers? Are we getting paid the right amounts?*
 
@@ -32,7 +32,7 @@ Most logistics businesses face a common challenge: data exists, but insights don
 - Are there shipments where we were under or overpaid?
 - Who are our most productive employees?
 
-LogiSense was built to answer all of these — and more — through a purpose-built analytics dashboard backed by real SQL logic.
+LogiSense was built to answer all of these and more through a purpose-built analytics dashboard backed by real SQL logic.
 
 ---
 
@@ -46,7 +46,7 @@ LogiSense was built to answer all of these — and more — through a purpose-bu
 | **Demo Mode** | Hit "Explore Demo Dashboard" and instantly explore a preloaded dataset — no file upload needed |
 | **Dark / Light Mode** | Full theme toggle for comfortable use at any time of day |
 | **Export** | Download your findings as a multi-sheet Excel file or a PDF report |
-| **No Backend Required** | Fully client-side — runs entirely in the browser, deploy anywhere |
+| **No Backend Required** | Fully client-side (runs entirely in the browser, deploy anywhere) |
 
 ---
 
@@ -54,16 +54,16 @@ LogiSense was built to answer all of these — and more — through a purpose-bu
 
 LogiSense runs **10 analytical queries**, each mapped to a real business decision:
 
-1. **Comprehensive Shipment Report** — A 360° view of every shipment: who shipped it, who handled it, what it cost, current status, and transit time
-2. **Geographic Distribution** — Breaks down domestic vs. international shipment volume and average charges by region
-3. **Branch Failure Analysis** — Ranks every branch by failed delivery rate to pinpoint last-mile bottlenecks
-4. **Charge Outlier Detection** — Uses IQR-based statistical analysis to flag shipments with anomalous charges
-5. **Payment Mismatch Detection** — Identifies shipments where the amount paid doesn't match what was charged, with the exact difference
-6. **High-Value Low-Frequency Customers** — Surfaces customers worth targeting for upsell or loyalty programs
-7. **Customer Segmentation** — Classifies all customers into VIP / Premium / Regular / New / Inactive using percentile-based logic
-8. **Churn Prediction** — Labels every customer as Active, At Risk, Churned, Legacy, or Never Shipped based on activity patterns
-9. **Employee Productivity Ranking** — Ranks employees by revenue generated and shipments handled
-10. **Data Quality Check** — Detects orphan records, missing fields, and invalid weight or charge entries
+1. **Comprehensive Shipment Report**: A 360° view of every shipment: who shipped it, who handled it, what it cost, current status, and transit time
+2. **Geographic Distribution**: Breaks down domestic vs. international shipment volume and average charges by region
+3. **Branch Failure Analysis**: Ranks every branch by failed delivery rate to pinpoint last-mile bottlenecks
+4. **Charge Outlier Detection**: Uses IQR-based statistical analysis to flag shipments with anomalous charges
+5. **Payment Mismatch Detection**: Identifies shipments where the amount paid doesn't match what was charged, with the exact difference
+6. **High-Value Low-Frequency Customers**: Surfaces customers worth targeting for upsell or loyalty programs
+7. **Customer Segmentation**: Classifies all customers into VIP / Premium / Regular / New / Inactive using percentile-based logic
+8. **Churn Prediction**: Labels every customer as Active, At Risk, Churned, Legacy, or Never Shipped based on activity patterns
+9. **Employee Productivity Ranking**: Ranks employees by revenue generated and shipments handled
+10. **Data Quality Check**: Detects orphan records, missing fields, and invalid weight or charge entries
 
 ---
 
@@ -127,13 +127,13 @@ LogiSense/
 
 No installation required. Three ways to get started:
 
-**Option 1 — Demo Mode**
+**Option 1 : Demo Mode**
 Click **Explore Demo Dashboard** on the landing page. A preloaded dataset spins up instantly — explore all 9 tabs without uploading anything.
 
-**Option 2 — New Company**
+**Option 2 : New Company**
 Download the 31-column CSV template from the app, fill it with your data, and upload. The dashboard builds itself automatically.
 
-**Option 3 — Legacy CSVs**
+**Option 3 : Legacy CSVs**
 Already have separate CSV files (Customer, Shipment, Payment, etc.)? Upload them as-is — LogiSense auto-detects the format and joins the tables for you.
 
 Once loaded, use the **SQL Query** toggle under any chart to see the exact query powering it. Export your results as Excel or PDF when you're done.
@@ -142,7 +142,7 @@ Once loaded, use the **SQL Query** toggle under any chart to see the exact query
 
 ### Running the Analysis Notebook Locally
 
-If you want to run the full database pipeline — DDL creation, data loading, SQL queries, and view generation — locally against your own PostgreSQL instance:
+If you want to run the full database pipeline (DDL creation, data loading, SQL queries, and view generation) locally against your own PostgreSQL instance:
 
 **Prerequisites**
 
@@ -173,7 +173,7 @@ PORT     = "5432"
 DATABASE = "your_database"
 ```
 
-Run all cells in sequence — the notebook handles DDL creation, CSV loading, all 10 analytical queries, and view creation end-to-end.
+Run all cells in sequence, the notebook handles DDL creation, CSV loading, all 10 analytical queries, and view creation end-to-end.
 
 ---
 
