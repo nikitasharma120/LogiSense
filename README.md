@@ -17,7 +17,7 @@
 
 ## 🧭 Overview
 
-**LogiSense** is a full-stack logistics analytics system built for the DS-604 (Database Management Systems) course at DA-IICT. It combines a normalized **PostgreSQL relational database** with a **browser-based interactive dashboard** that requires zero backend — just upload your data and explore.
+**LogiSense** is a full-stack logistics analytics system built for Logistics companies. It combines a normalized **PostgreSQL relational database** with a **browser-based interactive dashboard** that requires zero backend — just upload your data and explore.
 
 The platform answers real logistics business questions: delivery failures by region, payment mismatches, customer churn risk, employee productivity, charge outliers, and more — all driven by analytical SQL queries and visualized in an interactive UI.
 
