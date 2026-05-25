@@ -40,7 +40,7 @@ LogiSense was built to answer all of these and more through a purpose-built anal
 
 | Feature | What It Does |
 |---|---|
-| **Dual Upload Mode** | Upload a single unified 31-column CSV *or* your existing multi-file CSVs — the system auto-detects and joins them |
+| **Dual Upload Mode** | Upload a single unified 31-column CSV *or* your existing multi-file CSVs, the system auto-detects and joins them |
 | **9 Analytics Tabs** | Overview · Delivery · Financial · Customers · Employees · Transport · Data Quality · Alerts · Full Report |
 | **SQL Query Viewer** | Every single chart in the dashboard has a visible, expandable SQL query behind it — total transparency |
 | **Demo Mode** | Hit "Explore Demo Dashboard" and instantly explore a preloaded dataset — no file upload needed |
@@ -179,10 +179,10 @@ Run all cells in sequence, the notebook handles DDL creation, CSV loading, all 1
 
 ## Tech Stack
 
-- **Database** — PostgreSQL (normalized relational schema, analytical SQL views)
-- **Analysis Pipeline** — Python (Pandas, SQLAlchemy, Jupyter Notebook)
-- **Frontend** — Vanilla HTML/CSS/JavaScript (single-file, zero dependencies, zero backend)
-- **Deployment** — Netlify (static hosting)
+- **Database** : PostgreSQL (normalized relational schema, analytical SQL views)
+- **Analysis Pipeline** : Python (Pandas, SQLAlchemy, Jupyter Notebook)
+- **Frontend** : Vanilla HTML/CSS/JavaScript (single-file, zero dependencies, zero backend)
+- **Deployment** : Netlify (static hosting)
 
 ---
 
