@@ -2,7 +2,7 @@
 
 <img src="https://img.shields.io/badge/LogiSense-Logistics%20Intelligence%20Platform-0071e3?style=for-the-badge&logo=databricks&logoColor=white" alt="LogiSense" />
 
-<br/><br/>
+<br/>
 
 > **Turn raw logistics data into actionable insights — no SQL required, no data team needed.**
 
