@@ -1,92 +1,77 @@
-<div align="left">
+<div align="center">
 
-# LogiSense
-### Logistics Intelligence Platform
+<img src="https://img.shields.io/badge/LogiSense-Logistics%20Intelligence%20Platform-0071e3?style=for-the-badge&logo=databricks&logoColor=white" alt="LogiSense" />
 
-**Turn raw logistics data into actionable insights — no SQL, no setup.**
+<br/><br/>
+
+> **Turn raw logistics data into actionable insights — no SQL required, no data team needed.**
 
 [![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-logiisense.netlify.app-0071e3?style=for-the-badge)](https://logiisense.netlify.app/)
-
-[![Made With](https://img.shields.io/badge/Made%20With-Python%20%7C%20PostgreSQL%20%7C%20HTML-informational?style=flat-square)](https://logiisense.netlify.app/)
+[![Made With](https://img.shields.io/badge/Stack-Python%20%7C%20PostgreSQL%20%7C%20HTML-informational?style=flat-square)]()
 [![Status](https://img.shields.io/badge/Status-Active-success?style=flat-square)]()
-
+[![License](https://img.shields.io/badge/License-Academic%20Project-lightgrey?style=flat-square)]()
 
 </div>
 
 ---
 
-##  Overview
+## What is LogiSense?
 
-**LogiSense** is a full-stack logistics analytics system built for Logistics companies. It combines a normalized **PostgreSQL relational database** with a **browser-based interactive dashboard** that requires zero backend — just upload your data and explore.
+Logistics companies generate enormous amounts of data every day — shipments, payments, delivery statuses, employee records — but most of it sits unused in spreadsheets and databases. **LogiSense bridges that gap.**
 
-The platform answers real logistics business questions: delivery failures by region, payment mismatches, customer churn risk, employee productivity, charge outliers, and more — all driven by analytical SQL queries and visualized in an interactive UI.
+It's a full-stack logistics analytics platform that takes your raw operational data and transforms it into clear, visual business intelligence. Built on a normalized **PostgreSQL relational database** and paired with a **zero-backend browser dashboard**, LogiSense answers the questions that actually matter to logistics businesses: *Which branches are failing deliveries? Who are our at-risk customers? Are we getting paid the right amounts?*
 
-> **Built for companies who want to understand their logistics data fast, without needing a data team.**
+No SQL expertise needed. No server setup. Just upload your data and start exploring.
 
 ---
 
-##  Features
+## The Problem It Solves
 
-| Feature | Description |
+Most logistics businesses face a common challenge: data exists, but insights don't. Managers can't easily answer questions like:
+
+- Which delivery branch has the highest failure rate?
+- Which customers are about to churn?
+- Are there shipments where we were under or overpaid?
+- Who are our most productive employees?
+
+LogiSense was built to answer all of these — and more — through a purpose-built analytics dashboard backed by real SQL logic.
+
+---
+
+## Features
+
+| Feature | What It Does |
 |---|---|
-| **Dual Upload Mode** | Upload a single 31-column unified CSV *or* your legacy multi-CSV files — auto-detected and joined |
-|  **9 Analytics Tabs** | Overview, Delivery, Financial, Customers, Employees, Transport, Data Quality, Alerts, Full Report |
-| **SQL Query Viewer** | Every chart is backed by a visible, expandable SQL query |
-| **Demo Mode** | Explore a pre-loaded dataset instantly — no file needed |
-| **Dark / Light Mode** | Full theme toggle |
-| **Export** | Download results as multi-sheet Excel or PDF |
-| **No Backend** | Fully client-side — deploy anywhere, runs in browser |
+| **Dual Upload Mode** | Upload a single unified 31-column CSV *or* your existing multi-file CSVs — the system auto-detects and joins them |
+| **9 Analytics Tabs** | Overview · Delivery · Financial · Customers · Employees · Transport · Data Quality · Alerts · Full Report |
+| **SQL Query Viewer** | Every single chart in the dashboard has a visible, expandable SQL query behind it — total transparency |
+| **Demo Mode** | Hit "Explore Demo Dashboard" and instantly explore a preloaded dataset — no file upload needed |
+| **Dark / Light Mode** | Full theme toggle for comfortable use at any time of day |
+| **Export** | Download your findings as a multi-sheet Excel file or a PDF report |
+| **No Backend Required** | Fully client-side — runs entirely in the browser, deploy anywhere |
 
 ---
 
-##  Analytics Modules
+## Analytics Modules
 
-The platform runs **10 analytical queries** mapped to business decisions:
+LogiSense runs **10 analytical queries**, each mapped to a real business decision:
 
-1. **Comprehensive Shipment Report** — 360° view: customer, handler, charges, status, transit days
-2. **Geographic Distribution** — Domestic vs. International volume and average charges
-3. **Branch Failure Analysis** — Branches ranked by failed delivery rate (last-mile bottlenecks)
-4. **Charge Outlier Detection** — IQR-based flagging of anomalous shipment charges
-5. **Payment Mismatch Detection** — Overpaid / underpaid shipments with exact difference
-6. **High-Value Low-Frequency Customers** — Upsell and loyalty targeting
-7. **Customer Segmentation** — VIP / Premium / Regular / New / Inactive (percentile-based)
-8. **Churn Prediction** — Activity labels: Active, At Risk, Churned, Legacy, Never Shipped
-9. **Employee Productivity Ranking** — Revenue and shipment rank per employee
-10. **Data Quality Check** — Orphan detection, missing fields, invalid weights/charges
-
----
-
-##  Repository Structure
-
-```
-LogiSense/
-│
-├── README.md                             ← you are here
-├── requirements.txt                      ← Python dependencies
-├── .gitignore
-│
-├── app/
-│   └── logisense.html                    ← deployed single-file web app
-│
-├── analysis/
-│   ├── logistics_analysis.ipynb          ← full pipeline: DDL → ETL → queries → views
-│   └── milestone_report.pdf             ← project report (Milestones 3–4–5)
-│
-└── dataset/
-    ├── Customer.csv
-    ├── Employee_Details.csv
-    ├── employee_manages_shipment.csv
-    ├── Membership.csv
-    ├── Payment_Details.csv
-    ├── Shipment_Details_Corrected.csv
-    └── Status.csv
-```
+1. **Comprehensive Shipment Report** — A 360° view of every shipment: who shipped it, who handled it, what it cost, current status, and transit time
+2. **Geographic Distribution** — Breaks down domestic vs. international shipment volume and average charges by region
+3. **Branch Failure Analysis** — Ranks every branch by failed delivery rate to pinpoint last-mile bottlenecks
+4. **Charge Outlier Detection** — Uses IQR-based statistical analysis to flag shipments with anomalous charges
+5. **Payment Mismatch Detection** — Identifies shipments where the amount paid doesn't match what was charged, with the exact difference
+6. **High-Value Low-Frequency Customers** — Surfaces customers worth targeting for upsell or loyalty programs
+7. **Customer Segmentation** — Classifies all customers into VIP / Premium / Regular / New / Inactive using percentile-based logic
+8. **Churn Prediction** — Labels every customer as Active, At Risk, Churned, Legacy, or Never Shipped based on activity patterns
+9. **Employee Productivity Ranking** — Ranks employees by revenue generated and shipments handled
+10. **Data Quality Check** — Detects orphan records, missing fields, and invalid weight or charge entries
 
 ---
 
-##  Database Schema
+## Database Schema
 
-7 normalized tables in a PostgreSQL schema (`project`):
+Seven normalized tables in a PostgreSQL schema (`project`), designed to avoid redundancy while preserving all relationships:
 
 ```
 membership ──< customer ──< shipment ──< shipment_status
@@ -108,36 +93,80 @@ membership ──< customer ──< shipment ──< shipment_status
 
 ---
 
-##  Running the Notebook Locally
+## Repository Structure
 
-### Prerequisites
+```
+LogiSense/
+│
+├── README.md                             ← you are here
+├── requirements.txt                      ← Python dependencies
+├── .gitignore
+│
+├── app/
+│   └── logisense.html                    ← single-file deployed web app
+│
+├── analysis/
+│   ├── logistics_analysis.ipynb          ← full pipeline: DDL → ETL → queries → views
+│   └── milestone_report.pdf             ← project report (Milestones 3–4–5)
+│
+└── dataset/
+    ├── Customer.csv
+    ├── Employee_Details.csv
+    ├── employee_manages_shipment.csv
+    ├── Membership.csv
+    ├── Payment_Details.csv
+    ├── Shipment_Details_Corrected.csv
+    └── Status.csv
+```
+
+---
+
+## Getting Started
+
+### Using the Web App (Recommended)
+
+👉 **[https://logiisense.netlify.app/](https://logiisense.netlify.app/)**
+
+No installation required. Three ways to get started:
+
+**Option 1 — Demo Mode**
+Click **Explore Demo Dashboard** on the landing page. A preloaded dataset spins up instantly — explore all 9 tabs without uploading anything.
+
+**Option 2 — New Company**
+Download the 31-column CSV template from the app, fill it with your data, and upload. The dashboard builds itself automatically.
+
+**Option 3 — Legacy CSVs**
+Already have separate CSV files (Customer, Shipment, Payment, etc.)? Upload them as-is — LogiSense auto-detects the format and joins the tables for you.
+
+Once loaded, use the **SQL Query** toggle under any chart to see the exact query powering it. Export your results as Excel or PDF when you're done.
+
+---
+
+### Running the Analysis Notebook Locally
+
+If you want to run the full database pipeline — DDL creation, data loading, SQL queries, and view generation — locally against your own PostgreSQL instance:
+
+**Prerequisites**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Requirements
+Dependencies: `sqlalchemy`, `psycopg2-binary`, `pandas`
 
-```
-sqlalchemy
-psycopg2-binary
-pandas
-```
+**Setup**
 
-### Setup
-
-1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/LogiSense.git
+# 1. Clone the repo
+git clone https://github.com/nikitasharma120/LogiSense.git
 cd LogiSense
-```
 
-2. Open the notebook
-```bash
+# 2. Open the notebook
 jupyter notebook analysis/logistics_analysis.ipynb
 ```
 
-3. Update the database credentials in Step 2 of the notebook:
+In Step 2 of the notebook, update your database credentials:
+
 ```python
 USER     = "your_username"
 PASSWORD = "your_password"
@@ -146,36 +175,60 @@ PORT     = "5432"
 DATABASE = "your_database"
 ```
 
-4. Run all cells — DDL creation, CSV loading, all 10 queries, and view creation execute in sequence.
+Run all cells in sequence — the notebook handles DDL creation, CSV loading, all 10 analytical queries, and view creation end-to-end.
 
 ---
 
-##  Using the Web App
+## Tech Stack
 
-👉 **[https://logiisense.netlify.app/](https://logiisense.netlify.app/)**
-
-**Option 1 — Demo (no upload needed)**
-Click **Explore Demo Dashboard** on the landing page to instantly load sample data.
-
-**Option 2 — New Company**
-Download the 31-column CSV template → fill with your data → upload.
-
-**Option 3 — Legacy CSVs**
-Upload your existing CSV files (Customer, Shipment, Payment, etc.) — LogiSense auto-detects and joins them.
-
-Once loaded, explore all 9 dashboard tabs. Click **SQL Query** under any chart to see the exact query behind it. Export results as Excel or PDF.
+- **Database** — PostgreSQL (normalized relational schema, analytical SQL views)
+- **Analysis Pipeline** — Python (Pandas, SQLAlchemy, Jupyter Notebook)
+- **Frontend** — Vanilla HTML/CSS/JavaScript (single-file, zero dependencies, zero backend)
+- **Deployment** — Netlify (static hosting)
 
 ---
 
-##  Team
+## Meet the Team
 
-**THE INSIGHT EXPRESS** 
+**THE INSIGHT EXPRESS** — a three-person team that designed the schema, wrote the queries, built the dashboard, and shipped the whole thing.
 
-| Name | Enrollment |
-|---|---|
-| Sanjana | 202518002 |
-| Srishti | 202518003 |
-| Nikita | 202518038 |
+<br/>
 
----
+<table align="center">
+  <tr>
+    <td align="center" width="200">
+      <b>Sanjana</b><br/>
+      <sub>Enrollment: 202518002</sub>
+    </td>
+    <td align="center" width="200">
+      <b>Srishti</b><br/>
+      <sub>Enrollment: 202518003</sub>
+    </td>
+    <td align="center" width="200">
+      <b>Nikita</b><br/>
+      <sub>Enrollment: 202518038</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Sanjana006">
+        <img src="https://img.shields.io/badge/GitHub-Sanjana006-181717?style=flat-square&logo=github" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/srishti7103">
+      <img src="https://img.shields.io/badge/GitHub-srishti7103-181717?style=flat-square&logo=github" />
+    </td>
+    <td align="center">
+      <a href="https://github.com/nikitasharma120">
+        <img src="https://img.shields.io/badge/GitHub-nikitasharma120-181717?style=flat-square&logo=github" />
+      </a>
+    </td>
+  </tr>
+</table>
 
+<br/>
+
+<div align="center">
+  <sub>Built with curiosity, SQL, and a lot of logistics data. 📦</sub>
+</div>
