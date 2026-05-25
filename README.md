@@ -1,6 +1,6 @@
-<div align="center">
+<div align="left">
 
-#  LogiSense
+# LogiSense
 ### Logistics Intelligence Platform
 
 **Turn raw logistics data into actionable insights — no SQL, no setup.**
